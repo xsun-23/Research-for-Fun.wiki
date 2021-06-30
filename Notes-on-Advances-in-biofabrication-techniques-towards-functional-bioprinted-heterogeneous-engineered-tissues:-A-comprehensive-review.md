@@ -8,8 +8,6 @@ DOI: https://www.sciencedirect.com/science/article/pii/S2405886621000208?via%3Di
 ## Unfamiliar concepts:
 * organ-on-a-chip 
 * Scaffold-based tissue engineering methods: gas foaming, fiber bonding, solvent casting, phase separation, particulate leaching and freeze drying
-## Other Notes:
-* Issues with current biofabrication strategies:
 
 
 
